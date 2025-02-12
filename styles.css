@@ -20,7 +20,6 @@ html, body {
   display: flex;
   flex-flow: row wrap;
   justify-content: space-between;
-  gap: 10px;
   padding-bottom: 5%;
 }
 
@@ -79,13 +78,15 @@ min-width: fit-content;
 .content-Employment-Based {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  align-items: center;
+  justify-content: center;
   gap: 30px;
   width: 45%;
 }
 .content-About {
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
+  align-items: center;
   gap: 30px;
   width: 45%;
 }
@@ -102,6 +103,7 @@ min-width: fit-content;
   height: 100%;
   width: 100%;
   max-width: 250px;
+  transition: all 0.3s ease;
 }
 .Rectangle3 {
   max-width: 250px;
@@ -110,7 +112,18 @@ min-width: fit-content;
 }
 .Rectangle4 {
   max-height: 250px;
-  min-height: 150px;
+} 
+.content-shrank{
+  justify-content: space-around;
+
+
+}
+.shrunk {
+  width: 10%;
+  height: 10%;
+  color: #D9DBE7;
+  box-shadow: 0px 0px 5px 1px #014421 inset;
+  content-visibility: hidden;
 }
 .content {
   display: flex;
@@ -148,3 +161,5 @@ min-width: fit-content;
   text-decoration: none;
   text-align: right;
 }
+
+
