@@ -643,3 +643,24 @@ body.dark-mode {
     width: 250%; /* Set the desired width */
     border-radius: 50%; /* Creates the circle shape */
 }
+
+/* HEADINGS */
+h1.profile-name-container{
+    margin: 0;
+    font-size: inherit;
+    font-weight: inherit;
+}
+.story-name{
+    margin: 0.67em 0;
+    font-size: 2em;
+}
+.visually-hidden{
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
